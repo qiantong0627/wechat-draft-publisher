@@ -1,0 +1,20 @@
+{
+  "name": "wechat-draft-publisher",
+  "interface": {
+    "displayName": "WeChat Draft Publisher"
+  },
+  "plugins": [
+    {
+      "name": "wechat-draft-publisher",
+      "source": {
+        "source": "local",
+        "path": "./plugins/wechat-draft-publisher"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

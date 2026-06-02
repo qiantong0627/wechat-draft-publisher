@@ -1,0 +1,4 @@
+interface:
+  display_name: "WeChat Draft Publisher"
+  short_description: "Save reviewed articles to WeChat drafts"
+  default_prompt: "Use $wechat-draft-publisher to save this article to my WeChat public account draft box."

@@ -1,0 +1,18 @@
+{
+  "name": "wechat-draft-publisher",
+  "version": "0.1.0",
+  "description": "Safely save reviewed Markdown or styled HTML articles to a WeChat Official Account draft box.",
+  "author": {
+    "name": "qiantong0627"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Wechat Draft Publisher",
+    "shortDescription": "Save reviewed articles to WeChat drafts.",
+    "longDescription": "Render, inspect, create, and update WeChat Official Account drafts while keeping final publication manual.",
+    "developerName": "qiantong0627",
+    "category": "Productivity",
+    "capabilities": [],
+    "defaultPrompt": "Use $wechat-draft-publisher to render this article and save it to my WeChat Official Account draft box after review."
+  }
+}

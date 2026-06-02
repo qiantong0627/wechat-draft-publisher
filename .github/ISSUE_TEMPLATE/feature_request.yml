@@ -1,0 +1,25 @@
+name: Feature request
+description: Propose a scoped improvement that preserves manual publication.
+title: "[Feature] "
+labels:
+  - enhancement
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Final publication must remain manual. Requests that automate publication
+        are outside this project's security boundary.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What recurring workflow problem should this solve?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed behavior
+      description: Describe the smallest useful change.
+    validations:
+      required: true

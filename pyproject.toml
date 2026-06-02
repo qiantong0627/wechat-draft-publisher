@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wechat-draft-publisher"
+version = "0.1.0"
+description = "Safely save reviewed articles to a WeChat Official Account draft box."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+  { name = "qiantong0627" },
+]
+keywords = ["wechat", "official-account", "markdown", "codex", "agent-skill"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+]
+dependencies = [
+  "beautifulsoup4>=4.12",
+  "markdown>=3.5",
+  "Pillow>=10.0",
+  "PyYAML>=6.0",
+  "requests>=2.31",
+]
+
+[project.optional-dependencies]
+hybrid = [
+  "playwright>=1.50",
+]
+
+[project.scripts]
+wechat-draft = "wechat_draft_publisher.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/qiantong0627/wechat-draft-publisher"
+Issues = "https://github.com/qiantong0627/wechat-draft-publisher/issues"
+
+[tool.setuptools.packages.find]
+where = ["plugins/wechat-draft-publisher/src"]

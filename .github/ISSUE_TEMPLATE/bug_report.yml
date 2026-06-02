@@ -1,0 +1,35 @@
+name: Bug report
+description: Report a reproducible problem without including account secrets.
+title: "[Bug] "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a problem. Remove AppID values, AppSecret values,
+        access tokens, account identifiers, and draft IDs from logs.
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      description: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Reproduction steps
+      description: Include the command and a minimal redacted example.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      placeholder: "0.1.0"
+  - type: textarea
+    id: logs
+    attributes:
+      label: Redacted logs
+      description: Do not include secrets, tokens, account identifiers, or draft IDs.
